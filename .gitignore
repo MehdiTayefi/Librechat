@@ -1,0 +1,45 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode, and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebook, editor, and OS files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep the local data directory out of Git, including html/, models/,
+# justforfun_persian.pdf, and vector_index.sqlite. Track only the placeholder.
+/data/*
+!/data/.gitkeep
+
+# Generated datasets, indexes, and weights kept outside the default data directory
+documents.jsonl
+clean_documents.jsonl
+chunks.jsonl
+multilingual-e5-small/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt

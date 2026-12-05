@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LibreChat | دستیار لینوکس</title>
+  <link rel="stylesheet" href="/static/chat.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1><bdi>LibreChat</bdi></h1>
+      <p>سؤالت را دربارهٔ لینوکس بپرس.</p>
+    </header>
+
+    <section id="messages" role="log" aria-label="گفت‌وگو"></section>
+    <form id="chat">
+      <input id="question" type="text" aria-label="سؤال"
+             placeholder="سؤالت را بنویس…" required>
+      <button id="send" type="submit">ارسال</button>
+    </form>
+    <p id="status" role="status"></p>
+  </main>
+
+  <script src="/static/chat.js" defer></script>
+</body>
+</html>
